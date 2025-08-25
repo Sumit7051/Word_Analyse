@@ -1,0 +1,5 @@
+Java's core is the JVM, enabling it to run on any device.
+It is an object-oriented language, making code modular and reusable.
+Java is widely used for enterprise, mobile, and web applications.
+The "write once, run anywhere" philosophy is a key benefit of Java.
+Its vast ecosystem includes popular frameworks like Spring.
